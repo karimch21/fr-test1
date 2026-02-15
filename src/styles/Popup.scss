@@ -1,0 +1,91 @@
+.popup-overlay {
+    position: fixed;
+    top: -200%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+    .popup {
+        opacity: 0;
+        transition: opacity 0.5s;
+    }
+    &_active {
+        top: 0;
+        .popup {
+            opacity: 1;
+        }
+    }
+}
+
+.popup {
+    background: #fff;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    border-radius: 8px;
+    position: relative;
+    color: #0f0f17;
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+
+    &__inner {
+    }
+    &__header {
+        margin-bottom: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-content: center;
+    }
+    &__title {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 110%;
+        text-transform: uppercase;
+    }
+
+   
+
+    .wrap-inp + .wrap-inp {
+        margin-top: 10px;
+    }
+
+    .accept-inp {
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+
+    .btn-send {
+        span {
+            padding: 11px 21px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .popup {
+        padding: 20px;
+        height: 100%;
+        border-radius: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &__header {
+            margin-bottom: 20px;
+        }
+        &__title {
+            font-size: 20px;
+        }
+        &__btn-close svg{
+            width: 19px;
+            height: 19px;
+        }
+    }
+}
