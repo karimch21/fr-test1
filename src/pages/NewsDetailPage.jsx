@@ -8,7 +8,7 @@ const NewsDetailPage = () => {
   const [newsItem, setNewsItem] = useState(null);
 
   useEffect(() => {
-    fetch('/news.json')
+    fetch(`${import.meta.env.BASE_URL}news.json`)
       .then(res => res.json())
       .then(data => {
         const item = data.find(n => n.id === parseInt(id));

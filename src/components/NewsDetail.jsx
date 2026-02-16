@@ -6,7 +6,7 @@ const NewsDetail = ({ news }) => {
     <div className="news-detail container">
       <div className="news-detail__inner">
         <div className="news-detail__img">
-          <img src={news.img} alt="" />
+          <img src={import.meta.env.BASE_URL + news.img} alt="" />
         </div>
         <div className="news-detail__content">
           <div className='news-detail__title'>{news.title}</div>

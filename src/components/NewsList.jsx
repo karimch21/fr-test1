@@ -8,7 +8,7 @@ const NewsList = () => {
 
   useEffect(() => {
     setTimeout(() => {
-      fetch('/public/news.json')
+      fetch(`${import.meta.env.BASE_URL}news.json`)
         .then(res => res.json())
         .then(data => {
           setNews(data);
